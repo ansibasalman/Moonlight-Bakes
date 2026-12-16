@@ -1,0 +1,26 @@
+
+AI CONTENT GENERATION - MOONLIGHT BAKES
+
+1. Brand Identity Prompt:
+
+"Create a friendly and welcoming brand identity for Moonlight Bakes, a neighbourhood bakery that sells cakes, cupcakes and cookies. Suggest a suitable brand personality and tone."
+
+
+2. Website Content Prompt:
+
+"Write attractive and simple website content for a bakery called Moonlight Bakes. Include an introduction, About Us section, Our Menu section, Why Choose Us section and Contact Us section."
+
+
+3. Product Description Prompt:
+
+"Generate short and appealing descriptions for three bakery products: Vanilla Cupcakes, Chocolate Chip Cookies and Chocolate Cake. Use simple and attractive language."
+
+
+4. Contact Information Prompt:
+
+"Suggest suitable placeholder contact information for a fictional bakery website, including an email address and location."
+
+
+5. Website Design Prompt:
+
+"Suggest a professional website design for Moonlight Bakes using cream, blush pink and brown colours. The website should look welcoming, attractive and responsive."
